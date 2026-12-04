@@ -4,40 +4,28 @@ public class Main {
     public static  void main(String[] args){
     
         Scanner scanner = new Scanner(System.in);
-        System.out.print("Entrer le premier nombre : ");
-        double nbr1 = scanner.nextDouble();
-        System.err.print("");
 
-        System.out.print("Entrez le deuxième nombre : ");
-        double nbr2 = scanner.nextDouble();
+        // int i = 0;
 
-        System.out.println("Choisir une option \n1.Addition \n2.Soutraction \n3.Multiplication \n4.Division");
-        System.out.print("Entrez le numero correspodant à l'opération souhaitée : ");
-        int optionNum = scanner.nextInt();
+        // while (i <= 100) {
+        //     System.out.println(i);
+        //     i++;
+        // }
 
-        switch (optionNum) {
-            case 1:
-                System.out.println(nbr1 + " + " + nbr2 + " = " + (nbr1 + nbr2));
-                break;
-            case 2:
-                System.out.println(nbr1 + " - " + nbr2 + " = " + (nbr1 - nbr2));
-                break;
-            case 3:
-                System.out.println(nbr1 + " x " + nbr2 + " = " + (nbr1 * nbr2));
-                break;
-            case 4:
-                if(nbr2 == 0) return ;
-                System.out.println(nbr1 + " : " + nbr2 + " = " + (nbr1 / nbr2));
-                break;
-        
-            default:
-                System.out.println("Numéro d'option non reconnu !");
-                break;
-        }
+        // for(int i = 0; i <= 10; i++) 
+        //     System.out.println(i);
 
-        // System.out.print("Entrez votre age : ");
-        // int number = scanner.nextInt();
+        // String rep = "";
+
+        // do {
+        //     System.out.print("Voulez-vous continuer ? (o/n): ");
+        //     rep = scanner.nextLine();
+
+        // } while (rep == "O" || rep == "o");
     
+        // System.out.print("");
+        // System.err.println("Fin du programme");
+
         scanner.close();
     }
 }

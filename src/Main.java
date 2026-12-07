@@ -1,4 +1,5 @@
 import java.util.ArrayList;
+import java.util.Arrays;
 import java.util.HashMap;
 import java.util.HashSet;
 import java.util.List;
@@ -7,6 +8,16 @@ import java.util.Set;
 import java.util.TreeSet;
 
 public class Main {
+
+    public static void direBonjour(String nom){
+        System.out.print("Bonjour " + nom);
+    }
+
+    public  static  double somme(double nbr1, double nbr2)
+    {
+        return  nbr1 + nbr2;
+    }
+
     public static  void main(String[] args){
     
         Scanner scanner = new Scanner(System.in);
@@ -75,44 +86,60 @@ public class Main {
         // ensemble.forEach(System.out::println);
 
 
-        ArrayList<Double> notes = new ArrayList<Double>();
-        notes.add(12.0);
-        notes.add(16.0);
-        notes.add(17.0);
-        notes.add(13.2);
-        notes.add(12.9);
-        notes.add(14.8);
-        notes.add(16.8);
-        notes.add(14.4);
-        notes.add(10.7);
+        // ArrayList<Double> notes = new ArrayList<Double>();
+        // notes.add(12.0);
+        // notes.add(16.0);
+        // notes.add(17.0);
+        // notes.add(13.2);
+        // notes.add(12.9);
+        // notes.add(14.8);
+        // notes.add(16.8);
+        // notes.add(14.4);
+        // notes.add(10.7);
 
-        double min = 20;
-        double max = 0;
-        double sommeNotes = 0;
-        double nbrNotes = 0;
+        // double min = 20;
+        // double max = 0;
+        // double sommeNotes = 0;
+        // double nbrNotes = 0;
 
-        System.out.println("===== Voici les note des élèves de la Lic1 =========");
+        // System.out.println("===== Voici les note des élèves de la Lic1 =========");
 
-        for(double note : notes){
+        // for(double note : notes){
 
-            sommeNotes += note; 
-            nbrNotes ++;
+        //     sommeNotes += note; 
+        //     nbrNotes ++;
 
-            if(note < min){
-                min = note;
-            }
+        //     if(note < min){
+        //         min = note;
+        //     }
 
-            if(note > max){
-                max = note;
-            }
+        //     if(note > max){
+        //         max = note;
+        //     }
 
-            System.out.print(note + "; ");
-        }
+        //     System.out.print(note + "; ");
+        // }
 
-        System.out.println("");
-        System.out.println("La note moyenne de la classe est " + (sommeNotes/nbrNotes));
-        System.out.println("La note la plus basse de la classe est :  " + min);
-        System.out.println("La note la plus élevée de la classe est " + max);
+        // System.out.println("");
+        // System.out.println("La note moyenne de la classe est " + (sommeNotes/nbrNotes));
+        // System.out.println("La note la plus basse de la classe est :  " + min);
+        // System.out.println("La note la plus élevée de la classe est " + max);
+        // direBonjour("Romuald");
+        // System.out.println(somme(12, 7));
+
+        Personne p = new Eleve("Romuald", 19, "LIC3 LGL");
+        // p.nom = "Romuald";
+        // p.age = 19;
+
+        // System.out.println(p.nom);
+        // System.out.println(p.age);
+
+        p.sePresenter();
+
+        List<Double> notes = Arrays.asList(4.0,4.3);
+
         scanner.close();
     }
+
+    
 }
